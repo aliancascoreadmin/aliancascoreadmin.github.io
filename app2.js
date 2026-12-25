@@ -606,7 +606,7 @@ const m=[...((fx.tr||{}).m||[]),{id:'t'+Date.now(),p:data[p]?p:(Object.keys(data
 /*END TR*/
 /*EQ*/
 const EQ_DP=[["Reset",5],["Torres",5],["Creeper",4.5],["Secreto",4],["Paulo",4],["Lion",4],["Edu",4],["Toni Kroos",4],["Muun",3.5],["Washi",3.5],["Hajime",3.5],["Morin",3.5],["Moto",3.5],["Vito",3],["Campari Love",3],["Hlkl",3],["Paka",2.5],["Sawk",2,1],["Spectral",1.5,0],["Sintético",1,0]].map(([n,s,m])=>({n,s,m:m==null?null:m})),
-EQ_DT={"colo-colo":5,"u. católica":5,"universitario":4.5,"alianza lima":4.5,"u. de chile":4.5,"coquimbo":4.5,"cristal":4.5,"cienciano":4,"palestino":4,"everton":4,"melgar":4,"audax":4,"cusco":3.5,"o'higgins":3.5,"moquegua":3.5,"huancayo":3.5};
+EQ_DT={"colo-colo":5,"universidad católica":5,"universitario":4.5,"alianza lima":4.5,"universidad de chile":4.5,"coquimbo unido":4.5,"sporting cristal":4.5,"cienciano":4,"palestino":4,"everton-chi":4,"melgar":4,"audax italiano":4,"cusco":3.5,"o'higgins":3.5,"deportivo moquegua":3.5,"sport huancayo":3.5};
 let EQC=null,EQS={camp:'',round:-1,sel:null,avail:new Set(),plat:{},size:0,tol:.5,res:null,pl:{},cfg:false,err:''};
 const eqNz=t=>String(t||'').normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().trim(),
 eqSum=(L,P)=>L.reduce((a,n)=>a+(P[n]||0),0),
